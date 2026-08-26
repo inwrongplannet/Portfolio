@@ -26,7 +26,7 @@ const projects = [
     tags: ['Streamlit', 'FAISS', 'Gemini', 'LangChain'],
     type: 'RAG',
     detail: 'Reference build',
-    url: 'https://github.com/Abhishek-M-29/RAG-implementation',
+    url: 'https://github.com/inwrongplannet/RAG-implementation',
   },
   {
     title: 'Market-Researcher',
@@ -34,7 +34,7 @@ const projects = [
     tags: ['LangGraph', 'Perplexity', 'Gemini', 'Streamlit'],
     type: 'Agents',
     detail: 'Research workflow',
-    url: 'https://github.com/Abhishek-M-29/Market-Researcher',
+    url: 'https://github.com/inwrongplannet/Market-Researcher',
   },
 ]
 
