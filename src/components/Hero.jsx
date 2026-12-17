@@ -9,7 +9,11 @@ function SystemGrid() {
             <li key={cell.label}>
               <a href={cell.href}>
                 <span className="system-label">{cell.label}</span>
-                <span className="system-tool">{cell.tool}</span>
+                <span className="system-tool">
+                  {cell.tool.split(' · ').map((tool) => (
+                    <span key={tool} className="tool-item">{tool}</span>
+                  ))}
+                </span>
               </a>
             </li>
           ) : (
