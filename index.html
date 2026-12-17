@@ -4,12 +4,45 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Abhishek Muralidharan — CS Undergrad building AI systems. RAG, LLMs, Backend Architecture." />
-    <meta property="og:title" content="Abhishek Muralidharan" />
-    <meta property="og:description" content="AI Systems · Retrieval Engineering · Backend Architecture" />
+    <title>Abhishek Muralidharan · Backend &amp; applied AI</title>
+    <meta name="description" content="Abhishek Muralidharan — final-year CS student building the backend side of AI systems: APIs, data pipelines and retrieval." />
+    <meta property="og:title" content="Abhishek Muralidharan · Backend & applied AI" />
+    <meta property="og:description" content="Systems > models. RAG infrastructure, load-tested APIs and hash-linked ledgers." />
     <meta property="og:image" content="/Photo_Abhishek.jpeg" />
-    <meta name="theme-color" content="#0a0a0a" />
-    <title>Abhishek's Portfolio</title>
+    <meta name="theme-color" content="#f3f1ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)" />
+    <script>
+      // Set the edition before first paint so night mode never flashes light.
+      (function () {
+        var theme = 'day'
+        try {
+          var saved = localStorage.getItem('portfolio-theme')
+          if (saved === 'day' || saved === 'night') theme = saved
+          else if (window.matchMedia('(prefers-color-scheme: dark)').matches) theme = 'night'
+        } catch (e) {
+          if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) theme = 'night'
+        }
+        document.documentElement.dataset.theme = theme
+      })()
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abhishek Muralidharan",
+        "jobTitle": "Software Engineer Intern",
+        "worksFor": { "@type": "Organization", "name": "Breville (Sage)" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Acharya Institute of Technology" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+        "email": "mailto:abhishekmurali2006@gmail.com",
+        "knowsAbout": ["Backend engineering", "Retrieval-augmented generation", "Knowledge graphs", "FastAPI", "Redis", "PostgreSQL"],
+        "sameAs": [
+          "https://github.com/inwrongplannet",
+          "https://www.linkedin.com/in/abhishekmg/",
+          "https://leetcode.com/u/inwrongplannet/"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
