@@ -24,7 +24,7 @@ The live copy is in `src/data/content.js`; this file records what the site says 
 |---|---|---|
 | Aug 2026 – now | Software Engineer Intern | Breville (Sage), Bengaluru |
 | Mar – May 2026 | Back End Developer Intern | Indian Railways: backend + document crawler (code under NDA, not linked) |
-| 2023 – 2026 | Head of The Big O | AIT's tech club, founding member |
+| 2023 – 2025 | Head of The Big O | AIT's tech club, founding member |
 
 ## Selected work
 | No. | Project | Repo | Label | Drawing | Source of claims |
@@ -50,7 +50,7 @@ Eco-Sentry and MediMax are intentionally not shown.
 - **Ideathons**: Eureka 2025 1st (IIT Bombay), Inceptra 2025 3rd (BIT)
 - **Competitive**: Capture The Flag 1st (DSU), InQuery SQL 1st (KJU), Codenza 1st (Srishti 2025), Coding & Debugging 1st (SFGC), IT Quiz 1st (SFGC), IT Manager 2nd (KJU), Code Relay 3rd (KJU)
 - **Leadership** (from the owner):
-  - Head of The Big O, 2023–2026, founding member
+  - Head of The Big O, 2023–2025, founding member
   - Event Head, Ignite 2024: 600+ participants
   - Event Head, Tech Habba '25: 150+ volunteers, 2000+ participants
   - Event Head, Alumni Meet 2025: 2000+ participants
