@@ -15,7 +15,7 @@ Personal portfolio website built with **React + Vite**, set as an "engineering j
 ## Tech Stack
 
 - React 19
-- Vite (the build date feeds the masthead's "updated" line via `__BUILD_DATE__`)
+- Vite
 - Plain CSS with custom properties; one breakpoint at 600px
 - Local font packages: Newsreader and IBM Plex Mono
 - Day/night theme set before first paint (inline script in `index.html`), following the system setting until toggled

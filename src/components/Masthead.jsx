@@ -1,9 +1,6 @@
 import useTheme from '../hooks/useTheme'
 import { links, nav, status } from '../data/content'
 
-/* global __BUILD_DATE__ */
-const updated = new Date(__BUILD_DATE__).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
-
 export default function Masthead() {
   const { theme, toggleTheme } = useTheme()
   const night = theme === 'night'
@@ -11,7 +8,7 @@ export default function Masthead() {
   return (
     <header className="masthead">
       <div className="masthead-bar">
-        <span className="dateline tap">Bengaluru · updated {updated}</span>
+        <span className="dateline tap">Bengaluru, India</span>
         <nav className="masthead-nav" aria-label="Sections">
           {nav.map((item) => (
             <a key={item.href} href={item.href} className="tap nav-sections">{item.label}</a>
