@@ -1,37 +1,24 @@
-import useLenis from './hooks/useLenis'
-import ParticleField from './components/ParticleField'
-import NavBar from './components/NavBar'
+import Masthead from './components/Masthead'
 import Hero from './components/Hero'
-import SectionDivider from './components/SectionDivider'
+import Experience from './components/Experience'
+import Work from './components/Work'
 import About from './components/About'
-import Skills from './components/Skills'
-import Projects from './components/Projects'
-import Achievements from './components/Achievements'
-import Contact from './components/Contact'
+import Results from './components/Results'
 import Footer from './components/Footer'
 
 export default function App() {
-  useLenis()
-
   return (
-    <>
-      <a href="#hero" className="skip-to-content">Skip to content</a>
-      <ParticleField />
-      <NavBar />
-      <main>
-        <section id="hero"><Hero /></section>
-        <SectionDivider />
-        <section id="about"><About /></section>
-        <SectionDivider />
-        <section id="skills"><Skills /></section>
-        <SectionDivider />
-        <section id="projects"><Projects /></section>
-        <SectionDivider />
-        <section id="achievements"><Achievements /></section>
-        <SectionDivider />
-        <section id="contact"><Contact /></section>
+    <div className="page">
+      <a href="#main" className="skip-link">Skip to content</a>
+      <Masthead />
+      <main id="main">
+        <Hero />
+        <Experience />
+        <Work />
+        <About />
+        <Results />
       </main>
       <Footer />
-    </>
+    </div>
   )
 }
