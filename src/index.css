@@ -636,10 +636,16 @@ a {
   margin-top: 28px;
 }
 
-.leadership p {
-  margin: 0;
-  padding: 9px 0;
-  border-top: 1px solid var(--rule);
+.leadership-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column; /* read down, then across, in date order */
+  column-gap: 40px;
+}
+
+.place.when {
+  flex-basis: 64px;
 }
 
 /* ---------- Footer ---------- */
@@ -774,13 +780,73 @@ a {
     order: 1;
   }
 
+  .leadership-list {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-auto-flow: row;
+  }
+
   .about-text {
     order: 2;
+  }
+}
+
+/* ---------- Drawing motion: slow, quiet loops; off for reduced motion ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .drawing .flow {
+    animation: dash-flow 1.4s linear infinite;
+  }
+
+  .drawing .grow {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: bar-grow 7s ease-in-out infinite;
+  }
+
+  .drawing .pulse {
+    animation: link-pulse 3s ease-in-out infinite;
+  }
+
+  .drawing .pulse-late {
+    animation-delay: 0.6s;
+  }
+}
+
+@keyframes dash-flow {
+  to {
+    stroke-dashoffset: -8;
+  }
+}
+
+@keyframes bar-grow {
+  0% {
+    transform: scaleX(0.105);
+  }
+  25%,
+  85% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0.105);
+  }
+}
+
+@keyframes link-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  40% {
+    opacity: 1;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .drawing .motion {
+    display: none;
   }
 }

@@ -17,14 +17,14 @@ The live copy is in `src/data/content.js`; this file records what the site says 
 ## Hero
 - **Motto**: "Systems > models. Always." (from the GitHub profile README)
 - **Subline**: "A model is one box on the diagram. I'm a final-year CS student learning to build the rest: the APIs, queues, retrieval and storage that make it worth using."
-- **Fig. 0**: API (FastAPI), Auth + limits (JWT · SlowAPI), Queues (Redis · RQ), Retrieval (FAISS · LangChain), the model, Agents (LangGraph), Storage (PostgreSQL · Redis), Tracing (OpenTelemetry), Load tests (k6 · Locust). Each cell links to its project.
+- **System grid** (no figure label): API (FastAPI), Auth + limits (JWT · SlowAPI), Queues (Redis · RQ), Retrieval (FAISS · LangChain), the model, Agents (LangGraph), Storage (PostgreSQL · Redis), Tracing (OpenTelemetry), Load tests (k6 · Locust). Each cell links to its project.
 
-## Experience (LinkedIn)
+## Experience (LinkedIn; Big O dates from the owner)
 | When | Role | Where |
 |---|---|---|
 | Aug 2026 – now | Software Engineer Intern | Breville (Sage), Bengaluru |
 | Mar – May 2026 | Back End Developer Intern | Indian Railways: backend + document crawler (code under NDA, not linked) |
-| Aug 2024 – now | Head of The Big O | AIT's tech club, founding member |
+| 2023 – 2026 | Head of The Big O | AIT's tech club, founding member |
 
 ## Selected work
 | No. | Project | Repo | Label | Drawing | Source of claims |
@@ -49,7 +49,12 @@ Eco-Sentry and MediMax are intentionally not shown.
 - **Hackathons**: SimbaGPT 1st (national), CUEST 2.0 2nd (national), Srujana 2025 2nd (national), CypherQuest 2k25 3rd
 - **Ideathons**: Eureka 2025 1st (IIT Bombay), Inceptra 2025 3rd (BIT)
 - **Competitive**: Capture The Flag 1st (DSU), InQuery SQL 1st (KJU), Codenza 1st (Srishti 2025), Coding & Debugging 1st (SFGC), IT Quiz 1st (SFGC), IT Manager 2nd (KJU), Code Relay 3rd (KJU)
-- **Leadership**: Event Head, Tech Habba '25: 150+ volunteers, 2000+ participants
+- **Leadership** (from the owner):
+  - Head of The Big O, 2023–2026, founding member
+  - Event Head, Ignite 2024: 600+ participants
+  - Event Head, Tech Habba '25: 150+ volunteers, 2000+ participants
+  - Event Head, Alumni Meet 2025: 2000+ participants
+  - Technical Head, Acharya Habba 2025: 50k+ participants
 
 ## Contact
 "Let's build something useful." / "I'm interning now and exploring what comes next. If you're building something where clear thinking matters as much as the stack, I'd like to hear about it."

@@ -5,9 +5,9 @@ Personal portfolio website built with **React + Vite**, set as an "engineering j
 ## Sections
 
 - **Masthead** - Name, status line, section links, night-edition toggle and résumé
-- **Hero** - "Systems > models." and Fig. 0, a grid of the system parts around the model, each linking to the project that built it
+- **Hero** - "Systems > models." and a grid of the system parts around the model, each linking to the project that built it
 - **Experience** - Current and past roles
-- **Selected work** - RAG Framework, Link Forge and Vouch, then Market Research Engine, Causal Recommender and Project Aegis, each with a small SVG drawing (`src/components/drawings/`)
+- **Selected work** - RAG Framework, Link Forge and Vouch, then Market Research Engine, Causal Recommender and Project Aegis, each with a small SVG drawing with a quiet looping animation (`src/components/drawings/`; off under reduced motion)
 - **About** - Short bio, photo and education facts
 - **Results** - Hackathons, ideathons, competitive wins and leadership
 - **Contact** - Email and profile links, plus a colophon

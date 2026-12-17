@@ -36,9 +36,16 @@ export default function Results() {
       </div>
       <div className="leadership">
         <h3 className="results-group">Leadership</h3>
-        <p>
-          {results.leadership.role} <span className="muted">· {results.leadership.note}</span>
-        </p>
+        <ul className="result-list leadership-list">
+          {results.leadership.map((item) => (
+            <li key={item.role}>
+              <span className="place when">{item.when}</span>
+              <span>
+                {item.role} <span className="muted">· {item.note}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

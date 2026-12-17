@@ -12,6 +12,14 @@ export default function AgentLoop() {
       <path d="M94 93 L86 90 L91 83" fill="none" stroke="var(--accent)" strokeWidth="1.5" />
       <text x="120" y="28" fontSize="12.5" fontStyle="italic" textAnchor="middle" fill="var(--muted)">finding</text>
       <text x="120" y="134" fontSize="12.5" fontStyle="italic" textAnchor="middle" fill="var(--accent)">loops until verified</text>
+      <circle className="motion" r="2.5" fill="var(--ink)">
+        <animateMotion dur="4s" repeatCount="indefinite" path="M86 50 Q120 26 154 50" keyPoints="0;1;1" keyTimes="0;0.45;1" calcMode="linear" />
+        <animate attributeName="opacity" values="1;0" keyTimes="0;0.45" dur="4s" repeatCount="indefinite" calcMode="discrete" />
+      </circle>
+      <circle className="motion" r="2.5" fill="var(--accent)">
+        <animateMotion dur="4s" repeatCount="indefinite" path="M154 90 Q120 114 86 90" keyPoints="0;0;1;1" keyTimes="0;0.5;0.95;1" calcMode="linear" />
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;0.95" dur="4s" repeatCount="indefinite" calcMode="discrete" />
+      </circle>
       </g>
     </svg>
   )

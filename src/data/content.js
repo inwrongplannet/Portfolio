@@ -34,7 +34,7 @@ export const systemCells = [
 export const experience = [
   { when: 'Aug 2026 – now', role: 'Software Engineer Intern', org: 'Breville (Sage)', note: 'Bengaluru', current: true },
   { when: 'Mar – May 2026', role: 'Back End Developer Intern', org: 'Indian Railways', note: 'backend + document crawler' },
-  { when: 'Aug 2024 – now', role: 'Head of', org: 'The Big O', note: "AIT's tech club · founding member", roleThenOrg: true },
+  { when: '2023 – 2026', role: 'Head of', org: 'The Big O', note: "AIT's tech club · founding member", roleThenOrg: true },
 ]
 
 export const featured = [
@@ -129,5 +129,11 @@ export const results = {
     ['2nd', 'IT Manager, KJU'],
     ['3rd', 'Code Relay (CP), KJU'],
   ],
-  leadership: { role: "Event Head, Tech Habba '25", note: '150+ volunteers, 2000+ participants' },
+  leadership: [
+    { when: '2023–26', role: 'Head of The Big O', note: 'founding member' },
+    { when: '2024', role: 'Event Head, Ignite 2024', note: '600+ participants' },
+    { when: '2025', role: "Event Head, Tech Habba '25", note: '150+ volunteers, 2000+ participants' },
+    { when: '2025', role: 'Event Head, Alumni Meet 2025', note: '2000+ participants' },
+    { when: '2025', role: 'Technical Head, Acharya Habba 2025', note: '50k+ participants' },
+  ],
 }

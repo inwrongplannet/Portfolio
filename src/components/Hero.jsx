@@ -22,7 +22,7 @@ function SystemGrid() {
         )}
       </ol>
       <figcaption className="caption">
-        Fig. 0 — The model is one box. The work is everything around it; each part links to where I built it.
+        The model is one box. The work is everything around it; each part links to where I built it.
       </figcaption>
     </figure>
   )

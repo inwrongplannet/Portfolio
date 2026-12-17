@@ -2,7 +2,7 @@ import useTheme from '../hooks/useTheme'
 import { links, nav, status } from '../data/content'
 
 /* global __BUILD_DATE__ */
-const updated = new Date(__BUILD_DATE__).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })
+const updated = new Date(__BUILD_DATE__).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
 
 export default function Masthead() {
   const { theme, toggleTheme } = useTheme()

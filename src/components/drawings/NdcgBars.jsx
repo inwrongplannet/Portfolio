@@ -4,7 +4,7 @@ export default function NdcgBars() {
       <g transform="translate(5,0)">
       <text x="0" y="22" fontSize="12.5" fontStyle="italic" fill="var(--muted)">NDCG@10, 750 test sessions</text>
       <text x="0" y="52" fontSize="13" fill="var(--ink)">PPO</text>
-      <rect x="80" y="44" width="49" height="8" fill="var(--accent)" />
+      <rect className="grow" x="80" y="44" width="49" height="8" fill="var(--accent)" />
       <text x="135" y="52" fontSize="12.5" fill="var(--muted)">0.097</text>
       <text x="0" y="80" fontSize="13" fill="var(--muted)">random</text>
       <rect x="80" y="72" width="40" height="8" fill="var(--muted)" />
