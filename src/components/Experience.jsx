@@ -3,7 +3,7 @@ import { experience } from '../data/content'
 export default function Experience() {
   return (
     <section id="experience" className="section experience" aria-labelledby="experience-title">
-      <h2 id="experience-title" className="experience-title">Experience</h2>
+      <h2 id="experience-title" className="section-title">Experience</h2>
       <ol className="roles">
         {experience.map((job) => (
           <li key={job.when} className={job.current ? 'current' : undefined}>

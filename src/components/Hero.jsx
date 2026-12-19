@@ -1,4 +1,4 @@
-import { links, systemCells } from '../data/content'
+import { intro, links, systemCells } from '../data/content'
 
 function SystemGrid() {
   return (
@@ -32,6 +32,7 @@ export default function Hero() {
   return (
     <section className="hero" aria-label="Introduction">
       <div className="hero-text">
+        <p className="intro">{intro}</p>
         <p className="motto">
           Systems <span className="motto-gt">&gt;</span> models.<br /><em>Always.</em>
         </p>
@@ -40,8 +41,8 @@ export default function Hero() {
           queues, retrieval and storage that make it worth using.
         </p>
         <div className="hero-actions">
-          <a href="#work" className="tap button-solid">See the work ↓</a>
-          <a href={links.email} className="tap">Say hello</a>
+          <a href="#work" className="button button-solid">See the work</a>
+          <a href={links.email} className="button button-line">Say hello</a>
         </div>
       </div>
       <SystemGrid />

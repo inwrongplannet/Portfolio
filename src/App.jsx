@@ -1,4 +1,4 @@
-import Masthead from './components/Masthead'
+import Header from './components/Header'
 import Hero from './components/Hero'
 import Experience from './components/Experience'
 import Work from './components/Work'
@@ -8,9 +8,9 @@ import Footer from './components/Footer'
 
 export default function App() {
   return (
-    <div className="page">
+    <div id="top">
       <a href="#main" className="skip-link">Skip to content</a>
-      <Masthead />
+      <Header />
       <main id="main">
         <Hero />
         <Experience />

@@ -19,21 +19,21 @@ export function FeaturedProject({ project }) {
         <MyPart text={project.myPart} />
         <div className="project-links">
           {project.links.map((link) => (
-            <a key={link.href} href={link.href} className="tap" target="_blank" rel="noopener noreferrer">
+            <a key={link.href} href={link.href} className="button button-line" target="_blank" rel="noopener noreferrer">
               {link.label} ↗
             </a>
           ))}
         </div>
       </div>
-      <Drawing />
+      <div className="panel"><Drawing /></div>
     </article>
   )
 }
 
-export function BenchProject({ project, last }) {
+export function BenchProject({ project }) {
   const Drawing = drawings[project.drawing]
   return (
-    <article id={project.id} className={`project bench${last ? ' last' : ''}`}>
+    <article id={project.id} className="project bench">
       <div className="project-text">
         <h4 className="project-title">
           <a href={project.href} target="_blank" rel="noopener noreferrer">{project.title} ↗</a>
@@ -42,7 +42,7 @@ export function BenchProject({ project, last }) {
         <p className="project-body">{project.body}</p>
         <MyPart text={project.myPart} />
       </div>
-      <Drawing />
+      <div className="panel"><Drawing /></div>
     </article>
   )
 }

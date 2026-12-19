@@ -5,7 +5,7 @@ The live copy is in `src/data/content.js`; this file records what the site says 
 ## Meta
 - **Name**: Abhishek Muralidharan
 - **Positioning**: Backend · applied AI (no frontend claims)
-- **Status**: Final-year CS · AIT · CGPA 8.4 · open to what's next
+- **Line above the motto**: Backend and applied AI · Final-year CS at AIT
 - **Education**: B.E. Computer Science, Acharya Institute of Technology, graduating 2027, CGPA 8.4 / 10
 - **Location**: Bengaluru, India
 - **Email**: abhishekmurali2006@gmail.com
