@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section id="about" className="section about" aria-labelledby="about-title">
       <h2 id="about-title" className="section-title">About</h2>
-      <img src="/Photo_Abhishek.jpeg" alt="Abhishek Muralidharan" className="portrait" width="150" height="188" loading="lazy" />
+      <img src="/Photo_Abhishek.jpeg" alt="Abhishek Muralidharan" className="portrait" width="240" height="300" loading="lazy" />
       <div className="about-text">
         <p>{about.body}</p>
       </div>

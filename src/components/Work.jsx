@@ -9,8 +9,8 @@ export default function Work() {
         <FeaturedProject key={project.id} project={project} />
       ))}
       <h3 className="bench-title">More from the workbench</h3>
-      {workbench.map((project, i) => (
-        <BenchProject key={project.id} project={project} last={i === workbench.length - 1} />
+      {workbench.map((project) => (
+        <BenchProject key={project.id} project={project} />
       ))}
     </section>
   )

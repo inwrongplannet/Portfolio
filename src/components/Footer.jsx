@@ -29,7 +29,7 @@ export default function Footer() {
         </nav>
       </div>
       <p className="colophon">
-        Set in Newsreader and IBM Plex Mono. Built with React 19 + Vite. © {new Date().getFullYear()} Abhishek Muralidharan.
+        © {new Date().getFullYear()} Abhishek Muralidharan.
       </p>
     </footer>
   )

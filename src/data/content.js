@@ -13,11 +13,12 @@ export const links = {
 export const nav = [
   { href: '#experience', label: 'Experience' },
   { href: '#work', label: 'Work' },
+  { href: '#about', label: 'About' },
   { href: '#results', label: 'Results' },
   { href: '#contact', label: 'Contact' },
 ]
 
-export const status = ['Final-year CS · AIT · CGPA 8.4', 'Backend · applied AI']
+export const intro = 'Backend and applied AI · Final-year CS at AIT'
 
 export const systemCells = [
   { label: 'API', tool: 'FastAPI', href: '#rag-framework' },
@@ -40,7 +41,7 @@ export const experience = [
 export const featured = [
   {
     id: 'rag-framework',
-    eyebrow: 'No. 01 · Solo build · RAG infrastructure',
+    eyebrow: 'Solo build · RAG infrastructure',
     title: 'RAG Framework',
     lead: true,
     tagline: 'Bring your own vector store and LLM, and run it yourself.',
@@ -50,7 +51,7 @@ export const featured = [
   },
   {
     id: 'link-forge',
-    eyebrow: 'No. 02 · Solo build · Backend',
+    eyebrow: 'Solo build · Backend',
     title: 'Link Forge',
     body: 'A URL-shortener API where I practised production patterns: JWT access and refresh tokens, Redis cache-aside for redirects, rate limiting, and click analytics on PostgreSQL.',
     links: [{ label: 'GitHub', href: 'https://github.com/inwrongplannet/link-forge' }],
@@ -58,7 +59,7 @@ export const featured = [
   },
   {
     id: 'vouch',
-    eyebrow: 'No. 03 · Team of 3 · Srujana 2026',
+    eyebrow: 'Team of 3 · Srujana 2026',
     title: 'Vouch',
     body: "Fair, explainable credit evidence for borrowers a bureau can't see: cash-flow checks, stress tests and a Web-of-Trust where people stake reputation on each other.",
     myPart: "the trust lifecycle and its hash-linked evidence ledger; I also owned the repo and merged the team's work.",
